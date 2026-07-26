@@ -1,0 +1,307 @@
+# Clone Audit
+
+- Project: /Users/maryphuong/Library/Application Support/Open Design/namespaces/release-stable/data/projects/13ffca8a-206f-4b3c-9e94-b0af860930ce
+- Scanned files: 203
+- Findings: 556
+
+## 保真度硬伤（字体 / 图片 / 颜色）
+- 未发现
+
+## 追踪脚本 / 统计像素
+- .file-versions/9fae74076c7919f617c6ab70/0001-b28c96da-4d0a-43f6-a0c4-d85d11f9ace6.html:2 · Google Tag Manager · `googletagmanager`
+- .file-versions/9fae74076c7919f617c6ab70/0001-b28c96da-4d0a-43f6-a0c4-d85d11f9ace6.html:4 · Google Analytics / gtag · `gtag(`
+- .file-versions/9fae74076c7919f617c6ab70/0001-b28c96da-4d0a-43f6-a0c4-d85d11f9ace6.html:5 · Google Analytics / gtag · `gtag(`
+- .file-versions/9fae74076c7919f617c6ab70/0001-b28c96da-4d0a-43f6-a0c4-d85d11f9ace6.html:6 · Google Analytics / gtag · `gtag(`
+- .od-skills/web-clone-a5a9cd5828/SKILL.md:155 · Google Tag Manager · `googletagmanager`
+- _next/static/chunks/pages/_app-03395f99a8406e8a.js:1 · Google Tag Manager · `googletagmanager`
+- _next/static/chunks/pages/_app-03395f99a8406e8a.js:1 · Google Analytics / gtag · `gtag(`
+- _next/static/chunks/pages/_app-03395f99a8406e8a.js:1 · Google Analytics / gtag · `gtag(`
+- _next/static/chunks/pages/_app-03395f99a8406e8a.js:1 · Google Analytics / gtag · `gtag(`
+- _next/static/chunks/pages/_app-03395f99a8406e8a.js:1 · Google Analytics / gtag · `gtag(`
+- pos-restaurant.html:2 · Google Tag Manager · `gtm-yt`
+
+## 原站品牌残留
+- .file-versions/07e9b34b6621e177e9918b16/0001-47990be0-d055-4f04-abbb-4cc64b1597ad.html:2 · brand residue: ATC Group · `ATC Group`
+- .file-versions/0eb547304658805aad788d32/0001-0b3ce725-301f-4692-996a-d8b7d5b490eb.html:2 · brand residue: ATC Group · `ATC Group`
+- .file-versions/0eb547304658805aad788d32/0002-a85c8302-b10b-450f-8e09-9db68ec15151.html:2 · brand residue: ATC Group · `ATC Group`
+- .file-versions/17ea2a315931b80c211cc531/0001-0d3c6d4c-5a71-4b29-9004-e04d7267682f.html:2 · brand residue: ATC Group · `ATC Group`
+- .file-versions/2831498522afecdc1c464945/0001-c8622a5d-097e-4e31-bb5e-2696c6d33020.html:2 · brand residue: ATC Group · `ATC Group`
+- .file-versions/4a9d72f978cde5e3e5fa264d/0001-7ef0efad-de7c-4b78-8b32-da11dceed84c.html:2 · brand residue: ATC Group · `ATC Group`
+- .file-versions/70a9b3e015aace2a5cdf782d/0001-61ef6173-1111-4ee0-88aa-3423b0209bcc.html:2 · brand residue: ATC Group · `ATC Group`
+- .file-versions/83681a1fdebec5bf283f49bf/0001-7fcec621-54df-4db5-8547-e16c920ed2a9.html:2 · brand residue: ATC Group · `ATC Group`
+- .file-versions/9fae74076c7919f617c6ab70/0001-b28c96da-4d0a-43f6-a0c4-d85d11f9ace6.html:2 · brand residue: ATC Group · `ATC Group`
+- .file-versions/9fae74076c7919f617c6ab70/0001-b28c96da-4d0a-43f6-a0c4-d85d11f9ace6.html:7 · brand residue: ATC Group · `ATC group`
+- .file-versions/9fae74076c7919f617c6ab70/0001-b28c96da-4d0a-43f6-a0c4-d85d11f9ace6.html:7 · brand residue: ATC Group · `ATC group`
+- .file-versions/b707eb5791645a2d36ce28fe/0001-7c4f7cff-f115-45dc-8bc2-a88b45c8ab9b.html:2 · brand residue: ATC Group · `ATC Group`
+- .file-versions/b707eb5791645a2d36ce28fe/0001-7c4f7cff-f115-45dc-8bc2-a88b45c8ab9b.html:2 · brand residue: ATC Group · `ATC Group`
+- .file-versions/defc48772ed974b216efded7/0001-bc908d34-7ef7-47d3-8ec6-224b2ebbc3b3.html:2 · brand residue: ATC Group · `ATC Group`
+- .file-versions/e558314829502aad3be9450b/0001-90c66299-739f-4f2d-b426-fd88497953fd.html:2 · brand residue: ATC Group · `ATC Group`
+- _next/static/chunks/665-68d3c5d3f93acaf8.js:1 · brand residue: ATC Group · `ATC group`
+- _next/static/chunks/665-68d3c5d3f93acaf8.js:1 · brand residue: ATC Group · `ATC group`
+- _next/static/chunks/pages/_app-03395f99a8406e8a.js:1 · brand residue: ATC Group · `ATC Group`
+- _next/static/chunks/pages/about-us-5ee930c0aeef9bda.js:1 · brand residue: ATC Group · `ATC Group`
+- _next/static/chunks/pages/license-agreement-0931f18c262bf588.js:1 · brand residue: ATC Group · `ATC Group`
+- _next/static/chunks/pages/license-agreement-0931f18c262bf588.js:1 · brand residue: ATC Group · `ATC Group`
+- _next/static/chunks/pages/license-agreement-0931f18c262bf588.js:1 · brand residue: ATC Group · `ATC Group`
+- _next/static/chunks/pages/license-agreement-0931f18c262bf588.js:1 · brand residue: ATC Group · `ATC Group`
+- _next/static/chunks/pages/privacy-policy-eba9d78d3c4c8e0e.js:1 · brand residue: ATC Group · `ATC Group`
+- _next/static/chunks/pages/privacy-policy-eba9d78d3c4c8e0e.js:1 · brand residue: ATC Group · `ATC group`
+- _next/static/chunks/pages/smo-8b88f08d73cdb714.js:1 · brand residue: ATC Group · `ATC Group`
+- about-us.html:2 · brand residue: ATC Group · `ATC Group`
+- about-us.html:2 · brand residue: ATC Group · `ATC Group`
+- booking.html:2 · brand residue: ATC Group · `ATC Group`
+- build-website.html:2 · brand residue: ATC Group · `ATC Group`
+- checkin.html:2 · brand residue: ATC Group · `ATC Group`
+- cloud-signage.html:2 · brand residue: ATC Group · `ATC Group`
+- coming-soon.html:2 · brand residue: ATC Group · `ATC Group`
+- design-and-marketing.html:2 · brand residue: ATC Group · `ATC Group`
+- digital-menu.html:2 · brand residue: ATC Group · `ATC Group`
+- digital-signage.html:2 · brand residue: ATC Group · `ATC Group`
+- e-menu.html:2 · brand residue: ATC Group · `ATC Group`
+- face-attendance.html:2 · brand residue: ATC Group · `ATC Group`
+- google-ads.html:2 · brand residue: ATC Group · `ATC Group`
+- home.html:2 · brand residue: ATC Group · `ATC Group`
+- index.html:2 · brand residue: ATC Group · `ATC Group`
+- industries.html:2 · brand residue: ATC Group · `ATC Group`
+- inventory.html:2 · brand residue: ATC Group · `ATC Group`
+- license-agreement.html:2 · brand residue: ATC Group · `ATC Group`
+- license-agreement.html:2 · brand residue: ATC Group · `ATC Group`
+- license-agreement.html:2 · brand residue: ATC Group · `ATC Group`
+- license-agreement.html:2 · brand residue: ATC Group · `ATC Group`
+- license-agreement.html:2 · brand residue: ATC Group · `ATC Group`
+- news.html:2 · brand residue: ATC Group · `ATC Group`
+- online-order.html:2 · brand residue: ATC Group · `ATC Group`
+- pos-restaurant.html:2 · brand residue: ATC Group · `ATC Group`
+- pos-retail.html:2 · brand residue: ATC Group · `ATC Group`
+- pos-system.html:2 · brand residue: ATC Group · `ATC Group`
+- pricing-plan.html:2 · brand residue: ATC Group · `ATC Group`
+- privacy-policy.html:2 · brand residue: ATC Group · `ATC Group`
+- privacy-policy.html:2 · brand residue: ATC Group · `ATC Group`
+- privacy-policy.html:2 · brand residue: ATC Group · `ATC group`
+- product-page.html:2 · brand residue: ATC Group · `ATC Group`
+- request-demo-success.html:2 · brand residue: ATC Group · `ATC Group`
+- request-demo.html:2 · brand residue: ATC Group · `ATC Group`
+- salon.html:2 · brand residue: ATC Group · `ATC Group`
+- sem.html:2 · brand residue: ATC Group · `ATC Group`
+- seo.html:2 · brand residue: ATC Group · `ATC Group`
+- smo.html:2 · brand residue: ATC Group · `ATC Group`
+- smo.html:2 · brand residue: ATC Group · `ATC Group`
+- staff-management.html:2 · brand residue: ATC Group · `ATC Group`
+- visitor-analysis.html:2 · brand residue: ATC Group · `ATC Group`
+
+## 日文残留
+- 未发现
+
+## TODO / 占位内容
+- .od-skills/web-clone-a5a9cd5828/SKILL.md:265 · TODO / placeholder content · `TODO`
+- .od-skills/web-clone-a5a9cd5828/SKILL.md:280 · TODO / placeholder content · `TODO`
+- .od-skills/web-clone-a5a9cd5828/references/deliverables.md:137 · TODO / placeholder content · `TODO`
+- .od-skills/web-clone-a5a9cd5828/references/design-dna.md:41 · TODO / placeholder content · `TODO`
+- _next/static/media/person.8aa4ea09.svg:19 · TODO / placeholder content · `tODo`
+- _next/static/media/person.8aa4ea09.svg:19 · TODO / placeholder content · `TOdO`
+
+## 外部依赖 / 外链风险
+- .file-versions/07e9b34b6621e177e9918b16/0001-47990be0-d055-4f04-abbb-4cc64b1597ad.html:2 · external URL · `https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap`
+- .file-versions/07e9b34b6621e177e9918b16/0001-47990be0-d055-4f04-abbb-4cc64b1597ad.html:2 · external URL · `https://www.youtube.com/playlist?list=PL8XHLzpbxdYeGhI0koV4hjxeDVjfSxMBh`
+- .file-versions/07e9b34b6621e177e9918b16/0001-47990be0-d055-4f04-abbb-4cc64b1597ad.html:2 · external URL · `https://www.facebook.com/share/18sugzmMwv/`
+- .file-versions/07e9b34b6621e177e9918b16/0001-47990be0-d055-4f04-abbb-4cc64b1597ad.html:2 · external URL · `https://www.instagram.com/atcgroup.tech?igsh=MXcybHZ5OTBjZ2ZiMg==`
+- .file-versions/07e9b34b6621e177e9918b16/0001-47990be0-d055-4f04-abbb-4cc64b1597ad.html:2 · external URL · `https://www.linkedin.com/company/atc-grouptech/?viewAsMember=true`
+- .file-versions/0eb547304658805aad788d32/0001-0b3ce725-301f-4692-996a-d8b7d5b490eb.html:3 · external URL · `https://www.youtube.com/playlist?list=PL8XHLzpbxdYeGhI0koV4hjxeDVjfSxMBh`
+- .file-versions/0eb547304658805aad788d32/0001-0b3ce725-301f-4692-996a-d8b7d5b490eb.html:3 · external URL · `https://www.facebook.com/share/18sugzmMwv/`
+- .file-versions/0eb547304658805aad788d32/0001-0b3ce725-301f-4692-996a-d8b7d5b490eb.html:3 · external URL · `https://www.instagram.com/atcgroup.tech?igsh=MXcybHZ5OTBjZ2ZiMg==`
+- .file-versions/0eb547304658805aad788d32/0001-0b3ce725-301f-4692-996a-d8b7d5b490eb.html:3 · external URL · `https://www.linkedin.com/company/atc-grouptech/?viewAsMember=true`
+- .file-versions/0eb547304658805aad788d32/0002-a85c8302-b10b-450f-8e09-9db68ec15151.html:3 · external URL · `https://www.youtube.com/playlist?list=PL8XHLzpbxdYeGhI0koV4hjxeDVjfSxMBh`
+- .file-versions/0eb547304658805aad788d32/0002-a85c8302-b10b-450f-8e09-9db68ec15151.html:3 · external URL · `https://www.facebook.com/share/18sugzmMwv/`
+- .file-versions/0eb547304658805aad788d32/0002-a85c8302-b10b-450f-8e09-9db68ec15151.html:3 · external URL · `https://www.instagram.com/atcgroup.tech?igsh=MXcybHZ5OTBjZ2ZiMg==`
+- .file-versions/0eb547304658805aad788d32/0002-a85c8302-b10b-450f-8e09-9db68ec15151.html:3 · external URL · `https://www.linkedin.com/company/atc-grouptech/?viewAsMember=true`
+- .file-versions/0eb547304658805aad788d32/manifest.json:12 · external URL · `https://www.atcgroup.tech/`
+- .file-versions/17ea2a315931b80c211cc531/0001-0d3c6d4c-5a71-4b29-9004-e04d7267682f.html:2 · external URL · `https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap`
+- .file-versions/17ea2a315931b80c211cc531/0001-0d3c6d4c-5a71-4b29-9004-e04d7267682f.html:2 · external URL · `https://www.youtube.com/playlist?list=PL8XHLzpbxdYeGhI0koV4hjxeDVjfSxMBh`
+- .file-versions/17ea2a315931b80c211cc531/0001-0d3c6d4c-5a71-4b29-9004-e04d7267682f.html:2 · external URL · `https://www.facebook.com/share/18sugzmMwv/`
+- .file-versions/17ea2a315931b80c211cc531/0001-0d3c6d4c-5a71-4b29-9004-e04d7267682f.html:2 · external URL · `https://www.instagram.com/atcgroup.tech?igsh=MXcybHZ5OTBjZ2ZiMg==`
+- .file-versions/17ea2a315931b80c211cc531/0001-0d3c6d4c-5a71-4b29-9004-e04d7267682f.html:2 · external URL · `https://www.linkedin.com/company/atc-grouptech/?viewAsMember=true`
+- .file-versions/2831498522afecdc1c464945/0001-c8622a5d-097e-4e31-bb5e-2696c6d33020.html:2 · external URL · `https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap`
+- .file-versions/2831498522afecdc1c464945/0001-c8622a5d-097e-4e31-bb5e-2696c6d33020.html:2 · external URL · `https://www.youtube.com/playlist?list=PL8XHLzpbxdYeGhI0koV4hjxeDVjfSxMBh`
+- .file-versions/2831498522afecdc1c464945/0001-c8622a5d-097e-4e31-bb5e-2696c6d33020.html:2 · external URL · `https://www.facebook.com/share/18sugzmMwv/`
+- .file-versions/2831498522afecdc1c464945/0001-c8622a5d-097e-4e31-bb5e-2696c6d33020.html:2 · external URL · `https://www.instagram.com/atcgroup.tech?igsh=MXcybHZ5OTBjZ2ZiMg==`
+- .file-versions/2831498522afecdc1c464945/0001-c8622a5d-097e-4e31-bb5e-2696c6d33020.html:2 · external URL · `https://www.linkedin.com/company/atc-grouptech/?viewAsMember=true`
+- .file-versions/4a9d72f978cde5e3e5fa264d/0001-7ef0efad-de7c-4b78-8b32-da11dceed84c.html:2 · external URL · `https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap`
+- .file-versions/4a9d72f978cde5e3e5fa264d/0001-7ef0efad-de7c-4b78-8b32-da11dceed84c.html:4 · external URL · `https://www.youtube.com/playlist?list=PL8XHLzpbxdYeGhI0koV4hjxeDVjfSxMBh`
+- .file-versions/4a9d72f978cde5e3e5fa264d/0001-7ef0efad-de7c-4b78-8b32-da11dceed84c.html:4 · external URL · `https://www.facebook.com/share/18sugzmMwv/`
+- .file-versions/4a9d72f978cde5e3e5fa264d/0001-7ef0efad-de7c-4b78-8b32-da11dceed84c.html:4 · external URL · `https://www.instagram.com/atcgroup.tech?igsh=MXcybHZ5OTBjZ2ZiMg==`
+- .file-versions/4a9d72f978cde5e3e5fa264d/0001-7ef0efad-de7c-4b78-8b32-da11dceed84c.html:4 · external URL · `https://www.linkedin.com/company/atc-grouptech/?viewAsMember=true`
+- .file-versions/70a9b3e015aace2a5cdf782d/0001-61ef6173-1111-4ee0-88aa-3423b0209bcc.html:2 · external URL · `https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap`
+- .file-versions/70a9b3e015aace2a5cdf782d/0001-61ef6173-1111-4ee0-88aa-3423b0209bcc.html:2 · external URL · `https://www.youtube.com/playlist?list=PL8XHLzpbxdYeGhI0koV4hjxeDVjfSxMBh`
+- .file-versions/70a9b3e015aace2a5cdf782d/0001-61ef6173-1111-4ee0-88aa-3423b0209bcc.html:2 · external URL · `https://www.facebook.com/share/18sugzmMwv/`
+- .file-versions/70a9b3e015aace2a5cdf782d/0001-61ef6173-1111-4ee0-88aa-3423b0209bcc.html:2 · external URL · `https://www.instagram.com/atcgroup.tech?igsh=MXcybHZ5OTBjZ2ZiMg==`
+- .file-versions/70a9b3e015aace2a5cdf782d/0001-61ef6173-1111-4ee0-88aa-3423b0209bcc.html:2 · external URL · `https://www.linkedin.com/company/atc-grouptech/?viewAsMember=true`
+- .file-versions/83681a1fdebec5bf283f49bf/0001-7fcec621-54df-4db5-8547-e16c920ed2a9.html:2 · external URL · `https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap`
+- .file-versions/83681a1fdebec5bf283f49bf/0001-7fcec621-54df-4db5-8547-e16c920ed2a9.html:2 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/7804257170e5dbdd6e36e8a79d03d34058a5a9470bf8af5d4f8fa3eabe7a9619?apiKey=fd4c0e415a25`
+- .file-versions/83681a1fdebec5bf283f49bf/0001-7fcec621-54df-4db5-8547-e16c920ed2a9.html:2 · external URL · `https://www.youtube.com/playlist?list=PL8XHLzpbxdYeGhI0koV4hjxeDVjfSxMBh`
+- .file-versions/83681a1fdebec5bf283f49bf/0001-7fcec621-54df-4db5-8547-e16c920ed2a9.html:2 · external URL · `https://www.facebook.com/share/18sugzmMwv/`
+- .file-versions/83681a1fdebec5bf283f49bf/0001-7fcec621-54df-4db5-8547-e16c920ed2a9.html:2 · external URL · `https://www.instagram.com/atcgroup.tech?igsh=MXcybHZ5OTBjZ2ZiMg==`
+- .file-versions/83681a1fdebec5bf283f49bf/0001-7fcec621-54df-4db5-8547-e16c920ed2a9.html:2 · external URL · `https://www.linkedin.com/company/atc-grouptech/?viewAsMember=true`
+- .file-versions/9fae74076c7919f617c6ab70/0001-b28c96da-4d0a-43f6-a0c4-d85d11f9ace6.html:2 · external URL · `https://www.googletagmanager.com/gtag/js?id=G-KFHWCJ2JM6`
+- .file-versions/9fae74076c7919f617c6ab70/0001-b28c96da-4d0a-43f6-a0c4-d85d11f9ace6.html:7 · external URL · `https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap`
+- .file-versions/9fae74076c7919f617c6ab70/0001-b28c96da-4d0a-43f6-a0c4-d85d11f9ace6.html:7 · external URL · `https://schema.org`
+- .file-versions/9fae74076c7919f617c6ab70/0001-b28c96da-4d0a-43f6-a0c4-d85d11f9ace6.html:7 · external URL · `https://yourdomain.com/blog-post-url`
+- .file-versions/9fae74076c7919f617c6ab70/0001-b28c96da-4d0a-43f6-a0c4-d85d11f9ace6.html:7 · external URL · `https://www.atcgroup.tech/logo.png`
+- .file-versions/9fae74076c7919f617c6ab70/0001-b28c96da-4d0a-43f6-a0c4-d85d11f9ace6.html:8 · external URL · `https://www.youtube.com/playlist?list=PL8XHLzpbxdYeGhI0koV4hjxeDVjfSxMBh`
+- .file-versions/9fae74076c7919f617c6ab70/0001-b28c96da-4d0a-43f6-a0c4-d85d11f9ace6.html:8 · external URL · `https://www.facebook.com/share/18sugzmMwv/`
+- .file-versions/9fae74076c7919f617c6ab70/0001-b28c96da-4d0a-43f6-a0c4-d85d11f9ace6.html:8 · external URL · `https://www.instagram.com/atcgroup.tech?igsh=MXcybHZ5OTBjZ2ZiMg==`
+- .file-versions/9fae74076c7919f617c6ab70/0001-b28c96da-4d0a-43f6-a0c4-d85d11f9ace6.html:8 · external URL · `https://www.linkedin.com/company/atc-grouptech/?viewAsMember=true`
+- .file-versions/9fae74076c7919f617c6ab70/manifest.json:12 · external URL · `https://www.atcgroup.tech/`
+- .file-versions/b707eb5791645a2d36ce28fe/0001-7c4f7cff-f115-45dc-8bc2-a88b45c8ab9b.html:2 · external URL · `https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap`
+- .file-versions/b707eb5791645a2d36ce28fe/0001-7c4f7cff-f115-45dc-8bc2-a88b45c8ab9b.html:2 · external URL · `https://www.youtube.com/playlist?list=PL8XHLzpbxdYeGhI0koV4hjxeDVjfSxMBh`
+- .file-versions/b707eb5791645a2d36ce28fe/0001-7c4f7cff-f115-45dc-8bc2-a88b45c8ab9b.html:2 · external URL · `https://www.facebook.com/share/18sugzmMwv/`
+- .file-versions/b707eb5791645a2d36ce28fe/0001-7c4f7cff-f115-45dc-8bc2-a88b45c8ab9b.html:2 · external URL · `https://www.instagram.com/atcgroup.tech?igsh=MXcybHZ5OTBjZ2ZiMg==`
+- .file-versions/b707eb5791645a2d36ce28fe/0001-7c4f7cff-f115-45dc-8bc2-a88b45c8ab9b.html:2 · external URL · `https://www.linkedin.com/company/atc-grouptech/?viewAsMember=true`
+- .file-versions/defc48772ed974b216efded7/0001-bc908d34-7ef7-47d3-8ec6-224b2ebbc3b3.html:2 · external URL · `https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap`
+- .file-versions/defc48772ed974b216efded7/0001-bc908d34-7ef7-47d3-8ec6-224b2ebbc3b3.html:2 · external URL · `https://www.youtube.com/playlist?list=PL8XHLzpbxdYeGhI0koV4hjxeDVjfSxMBh`
+- .file-versions/defc48772ed974b216efded7/0001-bc908d34-7ef7-47d3-8ec6-224b2ebbc3b3.html:2 · external URL · `https://www.facebook.com/share/18sugzmMwv/`
+- .file-versions/defc48772ed974b216efded7/0001-bc908d34-7ef7-47d3-8ec6-224b2ebbc3b3.html:2 · external URL · `https://www.instagram.com/atcgroup.tech?igsh=MXcybHZ5OTBjZ2ZiMg==`
+- .file-versions/defc48772ed974b216efded7/0001-bc908d34-7ef7-47d3-8ec6-224b2ebbc3b3.html:2 · external URL · `https://www.linkedin.com/company/atc-grouptech/?viewAsMember=true`
+- .file-versions/e558314829502aad3be9450b/0001-90c66299-739f-4f2d-b426-fd88497953fd.html:2 · external URL · `https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap`
+- .file-versions/e558314829502aad3be9450b/0001-90c66299-739f-4f2d-b426-fd88497953fd.html:2 · external URL · `https://www.youtube.com/playlist?list=PL8XHLzpbxdYeGhI0koV4hjxeDVjfSxMBh`
+- .file-versions/e558314829502aad3be9450b/0001-90c66299-739f-4f2d-b426-fd88497953fd.html:2 · external URL · `https://www.facebook.com/share/18sugzmMwv/`
+- .file-versions/e558314829502aad3be9450b/0001-90c66299-739f-4f2d-b426-fd88497953fd.html:2 · external URL · `https://www.instagram.com/atcgroup.tech?igsh=MXcybHZ5OTBjZ2ZiMg==`
+- .file-versions/e558314829502aad3be9450b/0001-90c66299-739f-4f2d-b426-fd88497953fd.html:2 · external URL · `https://www.linkedin.com/company/atc-grouptech/?viewAsMember=true`
+- .od-skills/web-clone-a5a9cd5828/SKILL.md:64 · external URL · `https://raw.githubusercontent.com/`
+- .od-skills/web-clone-a5a9cd5828/SKILL.md:171 · external URL · `http://127.0.0.1:`
+- .od-skills/web-clone-a5a9cd5828/SKILL.md:176 · external URL · `http://127.0.0.1:`
+- .od-skills/web-clone-a5a9cd5828/SKILL.md:183 · external URL · `http://127.0.0.1:`
+- .od-skills/web-clone-a5a9cd5828/references/design-dna.md:7 · external URL · `https://github.com/zanwei/design-dna`
+- .od-skills/web-clone-a5a9cd5828/references/effect-extraction.md:6 · external URL · `https://github.com/lixiaolin94/skills`
+- .od-skills/web-clone-a5a9cd5828/references/marbles-case.md:3 · external URL · `https://chiuhans111.github.io/marbles/`
+- .od-skills/web-clone-a5a9cd5828/references/static-mirror.md:38 · external URL · `https://use.typekit.net/`
+- .od-skills/web-clone-a5a9cd5828/references/static-mirror.md:49 · external URL · `https://use.typekit.net/`
+- .od-skills/web-clone-a5a9cd5828/references/static-mirror.md:51 · external URL · `https://use\.typekit\.net/`
+- _next/static/chunks/126-409998ff6c800b3f.js:1 · external URL · `https://github.com/leandrowd/react-responsive-carousel/blob/master/TROUBLESHOOTING.md`
+- _next/static/chunks/126-409998ff6c800b3f.js:1 · external URL · `http://fb.me/use-check-prop-types`
+- _next/static/chunks/2.3c1685878810ad6a.js:1 · external URL · `https://github.com/ivanhofer/typesafe-i18n`
+- _next/static/chunks/259-60b6e2c0915f90ca.js:1 · external URL · `http://fb.me/use-check-prop-types`
+- _next/static/chunks/607-a2ac3b79b5b4273c.js:1 · external URL · `http://localhost`
+- _next/static/chunks/665-68d3c5d3f93acaf8.js:1 · external URL · `https://schema.org`
+- _next/static/chunks/665-68d3c5d3f93acaf8.js:1 · external URL · `https://www.atcgroup.tech/logo.png`
+- _next/static/chunks/665-68d3c5d3f93acaf8.js:1 · external URL · `https://yourdomain.com/blog-post-url`
+- _next/static/chunks/922-0afa7c99dc84cd02.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/abc576c62e72dcf219e4616b08909feaf33fd567cc58bd360297c399e15e1b80?apiKey=fd4c0e415a25`
+- _next/static/chunks/922-0afa7c99dc84cd02.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/b9e6c43b411341eb4a0c291448cd28ea9021c0447dd0bdfb76753dfa2f7e0de7?apiKey=fd4c0e415a25`
+- _next/static/chunks/922-0afa7c99dc84cd02.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/59cf663cfcf7db56604d3c76ed0f02d7e328de3b3fbb40c6ccceb81156564de8?apiKey=fd4c0e415a25`
+- _next/static/chunks/922-0afa7c99dc84cd02.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/bcb3b035ea27ca3b207ef4e2181c3b8ac13c49a3e337a11530b93866217f2550?apiKey=fd4c0e415a25`
+- _next/static/chunks/922-0afa7c99dc84cd02.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/ddcbbb0338f1c5aac7df90579c91874a3bb9b0ec18b58ba0cc1321ec8609465b?apiKey=fd4c0e415a25`
+- _next/static/chunks/922-0afa7c99dc84cd02.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/871d8a0477990057275192bd1e79da4acc6312bf8e12ce4545152cbfa0479c13?apiKey=fd4c0e415a25`
+- _next/static/chunks/922-0afa7c99dc84cd02.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/67df78205e0ee92e57500c8a81336bacf54cf342282011ae6d760e2361929d7d?apiKey=fd4c0e415a25`
+- _next/static/chunks/922-0afa7c99dc84cd02.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/1eb89ce415bdb6a16c0b4a46de2730cbdcec488d902b14f2d21ae408005bd184?apiKey=fd4c0e415a25`
+- _next/static/chunks/922-0afa7c99dc84cd02.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/f988d0f32e33331ef1d5585b828eb468611609ce3e2706489ee86a9059d5f656?apiKey=fd4c0e415a25`
+- _next/static/chunks/922-0afa7c99dc84cd02.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/b5817d2639df107c0f6f8843ea1a2d22bb36ad16d190ea718725ff6b9949d47d?apiKey=fd4c0e415a25`
+- _next/static/chunks/922-0afa7c99dc84cd02.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/7804257170e5dbdd6e36e8a79d03d34058a5a9470bf8af5d4f8fa3eabe7a9619?apiKey=fd4c0e415a25`
+- _next/static/chunks/94.f7136977b2a3033f.js:1 · external URL · `https://github.com/ivanhofer/typesafe-i18n`
+- _next/static/chunks/framework-3522b0d93c8e64f4.js:1 · external URL · `https://reactjs.org/docs/error-decoder.html?invariant=`
+- _next/static/chunks/main-966394c904eee33a.js:1 · external URL · `http://f`
+- _next/static/chunks/main-966394c904eee33a.js:1 · external URL · `http://n`
+- _next/static/chunks/main-966394c904eee33a.js:1 · external URL · `http://n`
+- _next/static/chunks/main-966394c904eee33a.js:1 · external URL · `https://nextjs.org/docs/messages/`
+- _next/static/chunks/main-966394c904eee33a.js:1 · external URL · `https://nextjs.org/docs/messages/client-side-exception-occurred`
+- _next/static/chunks/main-966394c904eee33a.js:1 · external URL · `http://n`
+- _next/static/chunks/main-966394c904eee33a.js:1 · external URL · `http://n`
+- _next/static/chunks/main-966394c904eee33a.js:1 · external URL · `https://nextjs.org/docs/messages/next-router-not-mounted`
+- _next/static/chunks/main-966394c904eee33a.js:1 · external URL · `https://nextjs.org/docs/messages/invalid-multi-match`
+- _next/static/chunks/main-966394c904eee33a.js:1 · external URL · `http://n`
+- _next/static/chunks/main-966394c904eee33a.js:1 · external URL · `https://nextjs.org/docs/messages/public-next-folder-conflict`
+- _next/static/chunks/main-966394c904eee33a.js:1 · external URL · `https://nextjs.org/docs/messages/404-get-initial-props`
+- _next/static/chunks/main-966394c904eee33a.js:1 · external URL · `https://nextjs.org/docs/messages/gssp-export`
+- _next/static/chunks/main-966394c904eee33a.js:1 · external URL · `https://nextjs.org/docs/messages/gssp-component-member`
+- _next/static/chunks/main-966394c904eee33a.js:1 · external URL · `https://nextjs.org/docs/messages/non-standard-node-env`
+- _next/static/chunks/main-966394c904eee33a.js:1 · external URL · `https://nextjs.org/docs/messages/ssg-fallback-true-export`
+- _next/static/chunks/main-966394c904eee33a.js:1 · external URL · `https://fonts.googleapis.com/css`
+- _next/static/chunks/main-966394c904eee33a.js:1 · external URL · `https://use.typekit.net/`
+- _next/static/chunks/pages/_app-03395f99a8406e8a.js:1 · external URL · `https://nextjs.org/docs/messages/invalid-images-config`
+- _next/static/chunks/pages/_app-03395f99a8406e8a.js:1 · external URL · `https://nextjs.org/docs/messages/next-image-missing-loader`
+- _next/static/chunks/pages/_app-03395f99a8406e8a.js:1 · external URL · `https://mui.com/production-error/?code=${e}'`
+- _next/static/chunks/pages/_app-03395f99a8406e8a.js:1 · external URL · `https://manage.wave-pos.de/download`
+- _next/static/chunks/pages/_app-03395f99a8406e8a.js:1 · external URL · `https://manage.wave-pos.de/download`
+- _next/static/chunks/pages/_app-03395f99a8406e8a.js:1 · external URL · `https://www.youtube.com/playlist?list=PL8XHLzpbxdYeGhI0koV4hjxeDVjfSxMBh`
+- _next/static/chunks/pages/_app-03395f99a8406e8a.js:1 · external URL · `https://www.facebook.com/share/18sugzmMwv/`
+- _next/static/chunks/pages/_app-03395f99a8406e8a.js:1 · external URL · `https://www.instagram.com/atcgroup.tech?igsh=MXcybHZ5OTBjZ2ZiMg==`
+- _next/static/chunks/pages/_app-03395f99a8406e8a.js:1 · external URL · `https://www.linkedin.com/company/atc-grouptech/?viewAsMember=true`
+- _next/static/chunks/pages/_app-03395f99a8406e8a.js:1 · external URL · `https://www.googletagmanager.com/gtag/js?id=G-KFHWCJ2JM6`
+- _next/static/chunks/pages/booking-709023dd9eb5af42.js:1 · external URL · `http://fb.me/use-check-prop-types`
+- _next/static/chunks/pages/build-website-b472321b70077ecb.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/8181c601bdf8ef64db397dce11aea31d3651c3bcc1a7202648a3e5cec174dc2d?apiKey=fd4c0e415a25`
+- _next/static/chunks/pages/build-website-b472321b70077ecb.js:1 · external URL · `http://fb.me/use-check-prop-types`
+- _next/static/chunks/pages/checkin-c6622cae377af333.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/8181c601bdf8ef64db397dce11aea31d3651c3bcc1a7202648a3e5cec174dc2d?apiKey=fd4c0e415a25`
+- _next/static/chunks/pages/checkin-c6622cae377af333.js:1 · external URL · `http://fb.me/use-check-prop-types`
+- _next/static/chunks/pages/digital-menu-23c5e2be1ec722d6.js:1 · external URL · `http://fb.me/use-check-prop-types`
+- _next/static/chunks/pages/digital-signage-dbcab7034f30b4f6.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/8181c601bdf8ef64db397dce11aea31d3651c3bcc1a7202648a3e5cec174dc2d?apiKey=fd4c0e415a25`
+- _next/static/chunks/pages/e-menu-9f983fbcaecea8ad.js:1 · external URL · `https://cdn.animaapp.com/projects/67baad928fb56c2deff49f48/releases/67c08e5281e7e2af57ac670d/img/fork-and-knife-10@2x.png`
+- _next/static/chunks/pages/e-menu-9f983fbcaecea8ad.js:1 · external URL · `https://cdn.animaapp.com/projects/67baad928fb56c2deff49f48/releases/67c08e5281e7e2af57ac670d/img/img-5@2x.png`
+- _next/static/chunks/pages/e-menu-9f983fbcaecea8ad.js:1 · external URL · `https://cdn.animaapp.com/projects/67baad928fb56c2deff49f48/releases/67bb24c4be5f07a7c6046258/img/atom-shape-2.png`
+- _next/static/chunks/pages/e-menu-9f983fbcaecea8ad.js:1 · external URL · `https://cdn.animaapp.com/projects/67baad928fb56c2deff49f48/releases/67bb24c4be5f07a7c6046258/img/atom-shape-2.png`
+- _next/static/chunks/pages/e-menu-9f983fbcaecea8ad.js:1 · external URL · `https://cdn.animaapp.com/projects/67baad928fb56c2deff49f48/releases/67bb24c4be5f07a7c6046258/img/atom-shape-2.png`
+- _next/static/chunks/pages/e-menu-9f983fbcaecea8ad.js:1 · external URL · `https://cdn.animaapp.com/projects/67baad928fb56c2deff49f48/releases/67bb24c4be5f07a7c6046258/img/atom-shape-2.png`
+- _next/static/chunks/pages/e-menu-9f983fbcaecea8ad.js:1 · external URL · `https://cdn.animaapp.com/projects/67baad928fb56c2deff49f48/releases/67bb24c4be5f07a7c6046258/img/atom-shape-2.png`
+- _next/static/chunks/pages/e-menu-9f983fbcaecea8ad.js:1 · external URL · `https://cdn.animaapp.com/projects/67baad928fb56c2deff49f48/releases/67bb24c4be5f07a7c6046258/img/atom-shape-2.png`
+- _next/static/chunks/pages/e-menu-9f983fbcaecea8ad.js:1 · external URL · `https://cdn.animaapp.com/projects/67baad928fb56c2deff49f48/releases/67bb24c4be5f07a7c6046258/img/atom-shape-2.png`
+- _next/static/chunks/pages/e-menu-9f983fbcaecea8ad.js:1 · external URL · `https://cdn.animaapp.com/projects/67baad928fb56c2deff49f48/releases/67c08e5281e7e2af57ac670d/img/img-6@2x.png`
+- _next/static/chunks/pages/e-menu-9f983fbcaecea8ad.js:1 · external URL · `https://cdn.animaapp.com/projects/67baad928fb56c2deff49f48/releases/67c08e5281e7e2af57ac670d/img/img-7@2x.png`
+- _next/static/chunks/pages/e-menu-9f983fbcaecea8ad.js:1 · external URL · `https://cdn.animaapp.com/projects/67baad928fb56c2deff49f48/releases/67bb24c4be5f07a7c6046258/img/atom-shape-2.png`
+- _next/static/chunks/pages/e-menu-9f983fbcaecea8ad.js:1 · external URL · `https://cdn.animaapp.com/projects/67baad928fb56c2deff49f48/releases/67bb24c4be5f07a7c6046258/img/atom-shape-2.png`
+- _next/static/chunks/pages/e-menu-9f983fbcaecea8ad.js:1 · external URL · `https://cdn.animaapp.com/projects/67baad928fb56c2deff49f48/releases/67bb24c4be5f07a7c6046258/img/atom-shape-2.png`
+- _next/static/chunks/pages/e-menu-9f983fbcaecea8ad.js:1 · external URL · `https://cdn.animaapp.com/projects/67baad928fb56c2deff49f48/releases/67bb24c4be5f07a7c6046258/img/atom-shape-2.png`
+- _next/static/chunks/pages/e-menu-9f983fbcaecea8ad.js:1 · external URL · `https://cdn.animaapp.com/projects/67baad928fb56c2deff49f48/releases/67bb24c4be5f07a7c6046258/img/atom-shape-2.png`
+- _next/static/chunks/pages/e-menu-9f983fbcaecea8ad.js:1 · external URL · `https://cdn.animaapp.com/projects/67baad928fb56c2deff49f48/releases/67bb24c4be5f07a7c6046258/img/atom-shape-2.png`
+- _next/static/chunks/pages/e-menu-9f983fbcaecea8ad.js:1 · external URL · `https://cdn.animaapp.com/projects/67baad928fb56c2deff49f48/releases/67bb24c4be5f07a7c6046258/img/atom-shape-2.png`
+- _next/static/chunks/pages/e-menu-9f983fbcaecea8ad.js:1 · external URL · `https://cdn.animaapp.com/projects/67baad928fb56c2deff49f48/releases/67c08e5281e7e2af57ac670d/img/img-8@2x.png`
+- _next/static/chunks/pages/e-menu-9f983fbcaecea8ad.js:1 · external URL · `https://cdn.animaapp.com/projects/67baad928fb56c2deff49f48/releases/67c08e5281e7e2af57ac670d/img/img-9@2x.png`
+- _next/static/chunks/pages/e-menu-9f983fbcaecea8ad.js:1 · external URL · `https://cdn.animaapp.com/projects/67baad928fb56c2deff49f48/releases/67bb24c4be5f07a7c6046258/img/atom-shape-2.png`
+- _next/static/chunks/pages/e-menu-9f983fbcaecea8ad.js:1 · external URL · `https://cdn.animaapp.com/projects/67baad928fb56c2deff49f48/releases/67c08e5281e7e2af57ac670d/img/fork-and-knife-11.png`
+- _next/static/chunks/pages/e-menu-9f983fbcaecea8ad.js:1 · external URL · `https://cdn.animaapp.com/projects/67baad928fb56c2deff49f48/releases/67c08e5281e7e2af57ac670d/img/fork-and-knife-12.png`
+- _next/static/chunks/pages/e-menu-9f983fbcaecea8ad.js:1 · external URL · `https://cdn.animaapp.com/projects/67baad928fb56c2deff49f48/releases/67c08e5281e7e2af57ac670d/img/fork-and-knife-13.png`
+- _next/static/chunks/pages/e-menu-9f983fbcaecea8ad.js:1 · external URL · `https://cdn.animaapp.com/projects/67baad928fb56c2deff49f48/releases/67c08e5281e7e2af57ac670d/img/fork-and-knife-14.png`
+- _next/static/chunks/pages/e-menu-9f983fbcaecea8ad.js:1 · external URL · `https://cdn.animaapp.com/projects/67baad928fb56c2deff49f48/releases/67c08e5281e7e2af57ac670d/img/fork-and-knife-15.png`
+- _next/static/chunks/pages/e-menu-9f983fbcaecea8ad.js:1 · external URL · `https://cdn.animaapp.com/projects/67baad928fb56c2deff49f48/releases/67c08e5281e7e2af57ac670d/img/fork-and-knife-16.png`
+- _next/static/chunks/pages/e-menu-9f983fbcaecea8ad.js:1 · external URL · `https://cdn.animaapp.com/projects/67baad928fb56c2deff49f48/releases/67c08e5281e7e2af57ac670d/img/fork-and-knife-17.png`
+- _next/static/chunks/pages/e-menu-9f983fbcaecea8ad.js:1 · external URL · `https://cdn.animaapp.com/projects/67baad928fb56c2deff49f48/releases/67c08e5281e7e2af57ac670d/img/fork-and-knife-18.png`
+- _next/static/chunks/pages/e-menu-9f983fbcaecea8ad.js:1 · external URL · `https://cdn.animaapp.com/projects/67baad928fb56c2deff49f48/releases/67c08e5281e7e2af57ac670d/img/fork-and-knife-19.png`
+- _next/static/chunks/pages/google-ads-8c158a2b6f452100.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/8181c601bdf8ef64db397dce11aea31d3651c3bcc1a7202648a3e5cec174dc2d?apiKey=fd4c0e415a25`
+- _next/static/chunks/pages/inventory-633956f79e8a8a8c.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/7804257170e5dbdd6e36e8a79d03d34058a5a9470bf8af5d4f8fa3eabe7a9619?apiKey=fd4c0e415a25`
+- _next/static/chunks/pages/inventory-633956f79e8a8a8c.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/ba2d1b56813ce0987f12e5a1dc4e66cb6e6e249745a41885928bb90b8dc7dd95?placeholderIfAbsent`
+- _next/static/chunks/pages/inventory-633956f79e8a8a8c.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/bdd7337b8ade63b6098b1f858f46e0f5caf854cc1833379bd80f78d083745e6b?placeholderIfAbsent`
+- _next/static/chunks/pages/inventory-633956f79e8a8a8c.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/a5264bbcca46cb3a571d26c6aa7026418cce6183af63c312967bf3e10f4dd82b?placeholderIfAbsent`
+- _next/static/chunks/pages/inventory-633956f79e8a8a8c.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/8181c601bdf8ef64db397dce11aea31d3651c3bcc1a7202648a3e5cec174dc2d?apiKey=fd4c0e415a25`
+- _next/static/chunks/pages/inventory-633956f79e8a8a8c.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/ff01e16a0e67bb4950122e87c09c6d6769faaa1f3197bcf35ed079b1651fdb8f?placeholderIfAbsent`
+- _next/static/chunks/pages/inventory-633956f79e8a8a8c.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/56a59174445dccf9235ba31b8ed40a6a531e03de36ef65252500a3b72802b38a?placeholderIfAbsent`
+- _next/static/chunks/pages/inventory-633956f79e8a8a8c.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/6d3d63b24d56b1bee53c1661b6ca9d78d20303b8ef77f1be3fcff12583ba8b7b?placeholderIfAbsent`
+- _next/static/chunks/pages/license-agreement-0931f18c262bf588.js:1 · external URL · `http://fb.me/use-check-prop-types`
+- _next/static/chunks/pages/pos-retail-0dbde6dfebce360f.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/abc576c62e72dcf219e4616b08909feaf33fd567cc58bd360297c399e15e1b80?apiKey=fd4c0e415a25`
+- _next/static/chunks/pages/pos-retail-0dbde6dfebce360f.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/b9e6c43b411341eb4a0c291448cd28ea9021c0447dd0bdfb76753dfa2f7e0de7?apiKey=fd4c0e415a25`
+- _next/static/chunks/pages/pos-retail-0dbde6dfebce360f.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/59cf663cfcf7db56604d3c76ed0f02d7e328de3b3fbb40c6ccceb81156564de8?apiKey=fd4c0e415a25`
+- _next/static/chunks/pages/pos-retail-0dbde6dfebce360f.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/bcb3b035ea27ca3b207ef4e2181c3b8ac13c49a3e337a11530b93866217f2550?apiKey=fd4c0e415a25`
+- _next/static/chunks/pages/pos-retail-0dbde6dfebce360f.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/ddcbbb0338f1c5aac7df90579c91874a3bb9b0ec18b58ba0cc1321ec8609465b?apiKey=fd4c0e415a25`
+- _next/static/chunks/pages/pos-retail-0dbde6dfebce360f.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/871d8a0477990057275192bd1e79da4acc6312bf8e12ce4545152cbfa0479c13?apiKey=fd4c0e415a25`
+- _next/static/chunks/pages/pos-retail-0dbde6dfebce360f.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/67df78205e0ee92e57500c8a81336bacf54cf342282011ae6d760e2361929d7d?apiKey=fd4c0e415a25`
+- _next/static/chunks/pages/pos-retail-0dbde6dfebce360f.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/1eb89ce415bdb6a16c0b4a46de2730cbdcec488d902b14f2d21ae408005bd184?apiKey=fd4c0e415a25`
+- _next/static/chunks/pages/pos-retail-0dbde6dfebce360f.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/f988d0f32e33331ef1d5585b828eb468611609ce3e2706489ee86a9059d5f656?apiKey=fd4c0e415a25`
+- _next/static/chunks/pages/pos-retail-0dbde6dfebce360f.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/b5817d2639df107c0f6f8843ea1a2d22bb36ad16d190ea718725ff6b9949d47d?apiKey=fd4c0e415a25`
+- _next/static/chunks/pages/pos-retail-0dbde6dfebce360f.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/d1f84806ea163dff3a5bedfae5b08d9c8d0f4b6a23fa36bc1e8c694520ef9104?apiKey=fd4c0e415a25`
+- _next/static/chunks/pages/pos-retail-0dbde6dfebce360f.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/5ce28a564baf76fb7b9f4b98e4e1434bbccf7ffd6d023cc69a2f0c4655933bf0?apiKey=fd4c0e415a25`
+- _next/static/chunks/pages/pos-retail-0dbde6dfebce360f.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/8181c601bdf8ef64db397dce11aea31d3651c3bcc1a7202648a3e5cec174dc2d?apiKey=fd4c0e415a25`
+- _next/static/chunks/pages/pos-retail-0dbde6dfebce360f.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/7804257170e5dbdd6e36e8a79d03d34058a5a9470bf8af5d4f8fa3eabe7a9619?apiKey=fd4c0e415a25`
+- _next/static/chunks/pages/pos-retail-0dbde6dfebce360f.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/7804257170e5dbdd6e36e8a79d03d34058a5a9470bf8af5d4f8fa3eabe7a9619?apiKey=fd4c0e415a25`
+- _next/static/chunks/pages/pos-retail-0dbde6dfebce360f.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/559d18981c6508df6d7a2bb65759cb20afbdbd299910566b2f2e5604fc9de0d2?apiKey=fd4c0e415a25`
+- _next/static/chunks/pages/pos-retail-0dbde6dfebce360f.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/7804257170e5dbdd6e36e8a79d03d34058a5a9470bf8af5d4f8fa3eabe7a9619?apiKey=fd4c0e415a25`
+- _next/static/chunks/pages/pricing-plan-b1730bda5c1ea7b4.js:1 · external URL · `http://fb.me/use-check-prop-types`
+- _next/static/chunks/pages/privacy-policy-eba9d78d3c4c8e0e.js:1 · external URL · `https://edpb.europa.eu/about-edpb/board/members_en.`
+- _next/static/chunks/pages/privacy-policy-eba9d78d3c4c8e0e.js:1 · external URL · `http://fb.me/use-check-prop-types`
+- _next/static/chunks/pages/product-page-9987c108086ecc8e.js:1 · external URL · `http://fb.me/use-check-prop-types`
+- _next/static/chunks/pages/salon-87d360a462bca6b5.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/279c8a2b0c98b9d627ab7f2b110cf7a71e1b09a626511be7526760401dc21fde?placeholderIfAbsent`
+- _next/static/chunks/pages/salon-87d360a462bca6b5.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/dbb6883067188d8cfed9919c60faeeccee198a89c28a345b7e8617516a23dda4?placeholderIfAbsent`
+- _next/static/chunks/pages/salon-87d360a462bca6b5.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/051a66839940dcf182360fc68af231108bfae9b503f5754cdfffe741b4f656ea?placeholderIfAbsent`
+- _next/static/chunks/pages/salon-87d360a462bca6b5.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/4a0f55d37b211b821b403ec218e42bc8b7b4d6cf7fe9669fe39993ddfc215c15?placeholderIfAbsent`
+- _next/static/chunks/pages/salon-87d360a462bca6b5.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/f5ecd832041ee7576a21b84c3280383458fde49ce870df5c37944397abd38364?placeholderIfAbsent`
+- _next/static/chunks/pages/salon-87d360a462bca6b5.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/6bed248b293d01496d538f024c88bf2472b84b13277bb88826dc987cc385906b?placeholderIfAbsent`
+- _next/static/chunks/pages/salon-87d360a462bca6b5.js:1 · external URL · `https://cdn.builder.io/api/v1/image/assets/fd4c0e415a25400790c54f27e2fad2de/6bed248b293d01496d538f024c88bf2472b84b13277bb88826dc987cc385906b?placeholderIfAbsent`
+- _next/static/chunks/pages/salon-87d360a462bca6b5.js:1 · external URL · `https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css`
+- 还有 272 条未展开
+
+## 结论
+- 需要处理上面的残留项后再声明可部署。
